@@ -1,0 +1,38 @@
+# Installed tools (recreate with `npm install` and `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`)
+node_modules/
+.venv/
+.models/
+
+# Media and generated files stay local. Only the empty folder structure is committed,
+# kept alive by a .gitkeep file in each folder.
+01_raw/**
+!01_raw/**/
+!01_raw/**/.gitkeep
+
+02_reference/**
+!02_reference/**/
+!02_reference/**/.gitkeep
+
+03_transcripts/**
+!03_transcripts/**/
+!03_transcripts/**/.gitkeep
+
+04_exports/**
+!04_exports/**/
+!04_exports/**/.gitkeep
+
+# Any stray media elsewhere
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+
+# Remotion build output and OS / editor clutter
+out/
+build/
+.remotion/
+.DS_Store
+Thumbs.db
+*.log
+.env

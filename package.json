@@ -1,0 +1,22 @@
+{
+  "name": "video-editing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render HaloReel 04_exports/halo-effect-office-psychology-part2.mp4",
+    "thumbnail": "remotion still HaloThumbnail 04_exports/halo-effect-thumbnail.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.541",
+    "@remotion/google-fonts": "^4.0.541",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.541"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
