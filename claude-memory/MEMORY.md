@@ -1,0 +1,8 @@
+- [Style preference](style-preference.md) — balanced pacing is the default; kinetic too busy, calm too dull
+- [Whyvine channel](y-vine-channel.md) — channel is "Whyvine", logo in 01_raw/icons, brand green #214C3B
+- [Unique story per reel](unique-story-per-reel.md) — never reuse the last part's staging; build each reel's world from its script
+- [History docs](history-docs.md) — history videos use parallax-doc style, not psychology rules
+- [No split background](no-split-background.md) — one continuous pastel frame; user disliked separated text/room
+- [Best first time](best-first-time.md) — user: "why always settle for normal"; polish and check densely before first delivery
+- [System design series](system-design-series.md) — unserious 3D/hologram/comic series, separate from Whyvine rules
+- [Full auto videos](full-auto-videos.md) — "make episode X" = run the whole pipeline end to end, no questions

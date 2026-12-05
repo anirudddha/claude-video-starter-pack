@@ -3,28 +3,24 @@ node_modules/
 .venv/
 .models/
 
-# Media and generated files stay local. Only the empty folder structure is committed,
-# kept alive by a .gitkeep file in each folder.
-01_raw/**
-!01_raw/**/
-!01_raw/**/.gitkeep
+# Inputs travel with the repo so the laptop and the VM render the same thing:
+# music, effects, logo, fonts, images, photos and voices are committed. Only exports stay local.
+!01_raw/**/*.mp3
 
 02_reference/**
 !02_reference/**/
 !02_reference/**/.gitkeep
 
-03_transcripts/**
-!03_transcripts/**/
-!03_transcripts/**/.gitkeep
 
 04_exports/**
 !04_exports/**/
 !04_exports/**/.gitkeep
 
-# Any stray media elsewhere
+# Any stray media elsewhere (01_raw mp3s are allowed above)
 *.mp4
 *.mov
 *.mp3
+!01_raw/**/*.mp3
 *.wav
 *.m4a
 
@@ -36,3 +32,6 @@ build/
 Thumbs.db
 *.log
 .env
+.claude/settings.local.json
+scripts/__pycache__/
+.remotion-gl.env

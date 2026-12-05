@@ -4,19 +4,27 @@
   "type": "module",
   "scripts": {
     "studio": "remotion studio",
-    "render": "remotion render HaloReel 04_exports/halo-effect-office-psychology-part2.mp4",
-    "thumbnail": "remotion still HaloThumbnail 04_exports/halo-effect-thumbnail.png"
+    "setup:check": "node scripts/verify-setup.mjs",
+    "setup:reference": "node scripts/verify-setup.mjs --write"
   },
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
     "@remotion/cli": "^4.0.541",
     "@remotion/google-fonts": "^4.0.541",
+    "@remotion/three": "^4.0.541",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "remotion": "^4.0.541"
+    "remotion": "^4.0.541",
+    "three": "^0.181.2"
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
     "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": "24.18.0",
+    "npm": "11.16.0"
   }
 }

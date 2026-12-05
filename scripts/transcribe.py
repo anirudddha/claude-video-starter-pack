@@ -11,11 +11,13 @@ from faster_whisper import WhisperModel
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL = "large-v3-turbo"
+# Pinned model snapshot so the laptop and the VM transcribe with the exact same weights.
+REVISION = "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf"
 
 
 def run(audio, language, device, compute_type):
     model = WhisperModel(MODEL, device=device, compute_type=compute_type,
-                         download_root=str(ROOT / ".models"))
+                         download_root=str(ROOT / ".models"), revision=REVISION)
     segments, info = model.transcribe(audio, language=language, word_timestamps=True, vad_filter=True,
                                       condition_on_previous_text=False)
     # Segments are lazy: GPU failures only surface while iterating.
